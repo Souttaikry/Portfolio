@@ -164,6 +164,7 @@ header {
     background: var(--white);
     cursor: pointer;
     transition: .3s ease;
+    font-family: misans khmer;
 }
 
 .design-card:hover {
@@ -586,3 +587,4 @@ header {
         transform: none;
     }
 }
+

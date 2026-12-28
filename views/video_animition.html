@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video &amp; Animation | Sout Taikry</title>
+    <link rel="stylesheet" href="../css/video_animition.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="/" class="logo">Sout <span>Taikry</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="/">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#approach">Projects</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section" id="approach">
+            <div class="section-heading">
+                <p>MY WORK</p>
+                <h2>Video &amp; <span>Animation</span></h2>
+            </div>
+            <p class="design-intro">A selection of my video editing and animation work. Click any project to watch it.</p>
+            <div class="design-gallery" id="gallery"></div>
+        </section>
+
+        <section class="section" id="services">
+            <div class="section-heading">
+                <p>WHAT I DO</p>
+                <h2>Video <span>Services</span></h2>
+            </div>
+            <div class="skills-container">
+                <article class="skill-card"><h3>Video Editing</h3><p>Cutting, color and sound for short videos.</p></article>
+                <article class="skill-card"><h3>Motion Graphics</h3><p>Animated text, shapes and logos.</p></article>
+                <article class="skill-card"><h3>Social Media Videos</h3><p>Short promotions for products and events.</p></article>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="contact-box">
+                <h3>Have a video project in mind?</h3>
+                <p>Let's bring your idea to life.</p>
+                <a class="btn primary" href="mailto:your-email@example.com">Get in touch</a>
+            </div>
+        </section>
+    </main>
+
+    <dialog class="player" id="player">
+        <video id="playerVideo" controls playsinline></video>
+        <h2 id="playerTitle"></h2>
+        <p id="playerText"></p>
+        <button class="btn primary" id="playerClose" type="button">Close video</button>
+    </dialog>
+
+    <script>
+        // Edit this list: file name in /images, category, title, description
+        const projects = [
+            ["toll-payment.mp4", "Video Editing", "Expressway Toll Payment", "A short video about paying the expressway toll."]
+        ];
+
+        const player = document.getElementById("player");
+        const big = document.getElementById("playerVideo");
+
+        projects.forEach(([file, category, title, text]) => {
+            const card = document.createElement("article");
+            card.className = "design-card";
+            card.tabIndex = 0;
+            card.setAttribute("role", "button");
+            card.innerHTML = `
+                <div class="design-card-preview">
+                    <video src="/images/${file}#t=0.1" muted loop playsinline preload="metadata"></video>
+                </div>
+                <div class="design-card-info">
+                    <div><p>${category}</p><h3>${title}</h3></div>
+                    <span>▶</span>
+                </div>`;
+
+            const preview = card.querySelector("video");
+            let src = "/images/" + file;
+            // If that name is missing, use the original Khmer file name
+            preview.addEventListener("error", () => {
+                if (file !== "toll-payment.mp4" || src.includes("%")) return;
+                src = "/images/" + encodeURIComponent("បង់ប្រាក់ផ្លូវល្បឿនលឿន.mp4");
+                preview.src = src + "#t=0.1";
+            });
+            card.addEventListener("mouseenter", () => preview.play().catch(() => {}));
+            card.addEventListener("mouseleave", () => preview.pause());
+
+            const open = () => {
+                preview.pause();
+                big.src = src;
+                document.getElementById("playerTitle").textContent = title;
+                document.getElementById("playerText").textContent = text;
+                player.showModal();
+                big.play().catch(() => {});
+            };
+            card.addEventListener("click", open);
+            card.addEventListener("keydown", e => {
+                if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); }
+            });
+            document.getElementById("gallery").append(card);
+        });
+
+        document.getElementById("playerClose").addEventListener("click", () => player.close());
+        player.addEventListener("close", () => big.pause());
+
+        document.getElementById("menuBtn").addEventListener("click", () => {
+            document.getElementById("navLinks").classList.toggle("active");
+        });
+    </script>
+</body>
+</html>
