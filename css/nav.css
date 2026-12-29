@@ -1,0 +1,13 @@
+header.site-header{position:relative;top:auto;width:100%;background:transparent;color:#fff;z-index:50;font-family:Poppins,sans-serif}
+.site-nav{width:min(1140px,100% - 40px);margin:auto;padding:18px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+header .site-logo{color:#fff;font-weight:800;font-size:20px;text-decoration:none}
+header .site-logo span{color:#27090E}
+.site-links{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+.site-links a{display:block;padding:7px 16px;border-radius:30px;color:#fff;font-size:13px;text-decoration:none}
+.site-links a:hover,.site-links a[aria-current="page"]{background:rgba(255,255,255,.2)}
+.site-toggle{display:none;background:none;border:0;color:#fff;font-size:24px;cursor:pointer}
+@media(max-width:700px){
+  .site-toggle{display:block}
+  .site-links{display:none;width:100%;flex-direction:column;background:#411016;border-radius:12px;padding:10px;margin-top:10px}
+  .site-links.open{display:flex}
+}

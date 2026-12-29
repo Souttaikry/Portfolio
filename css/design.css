@@ -1,4 +1,3 @@
-
 /* =====================================
    GLOBAL
 ===================================== */
@@ -41,7 +40,6 @@ header {
     top: 0;
     z-index: 100;
     background: #CC6F08 ;
-    backdrop-filter: blur(12px);
 }
 
 .navbar {
@@ -193,8 +191,20 @@ header {
     transition: transform .4s ease;
 }
 
+.artwork-card .design-card-preview {
+    background: var(--white);
+}
+
+.artwork-card .design-card-preview img {
+    object-fit: contain;
+}
+
 .design-card:hover .design-card-preview img {
     transform: scale(1.06);
+}
+
+.artwork-card:hover .design-card-preview img {
+    transform: none;
 }
 
 .design-card-info {
@@ -588,3 +598,108 @@ header {
     }
 }
 
+
+header .logo span, header .brand span { color: #ffe0ad; }
+
+/* =====================================
+   CATEGORY FILTERS
+===================================== */
+
+.design-filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 28px;
+}
+
+.design-filters button {
+    padding: 10px 18px;
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    background: var(--white);
+    color: var(--burgundy);
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.design-filters button span {
+    margin-left: 4px;
+    opacity: .65;
+}
+
+.design-filters button:hover {
+    border-color: var(--orange);
+}
+
+.design-filters button[aria-pressed="true"] {
+    border-color: var(--burgundy);
+    background: var(--burgundy);
+    color: var(--white);
+}
+
+.design-filters button:focus-visible {
+    outline: 3px solid var(--orange);
+    outline-offset: 3px;
+}
+
+.design-card[hidden] {
+    display: none;
+}
+
+/* =====================================
+   FIT TO IMAGE SIZE
+===================================== */
+
+.design-gallery {
+    display: block;
+    columns: 3;
+    column-gap: 20px;
+}
+
+.design-card {
+    break-inside: avoid;
+    margin-bottom: 20px;
+}
+
+.modal-content {
+    grid-template-columns: var(--image-width, 500px) 380px;
+    width: auto;
+    max-width: calc(100vw - 40px);
+}
+
+.modal-image {
+    min-height: 0;
+}
+
+.modal-image img {
+    width: 100%;
+    height: auto;
+    max-height: none;
+}
+
+@media (max-width: 768px) {
+    .design-gallery {
+        columns: 2;
+        column-gap: 12px;
+    }
+
+    .design-card {
+        margin-bottom: 12px;
+    }
+
+    .modal-content {
+        grid-template-columns: minmax(0, 1fr);
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .modal-image {
+        max-height: none;
+    }
+
+    .modal-image img {
+        max-height: 60vh;
+    }
+}

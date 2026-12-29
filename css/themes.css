@@ -1,0 +1,45 @@
+/* One theme per kind of work. To go back, remove the class on <body>. */
+
+/* ===== Graphic design: print poster (paper, ink, magenta) ===== */
+body.theme-graphic { --cream:#fbfaf7; --burgundy:#141414; --orange:#e5087e; --orange-dark:#b80665; --muted:#55524f; --border:#141414; }
+.theme-graphic header { background:#141414; }
+.theme-graphic header .logo span { color:#ffd400; }
+.theme-graphic .nav-links.active { background:#141414; }
+.theme-graphic .section-heading h2 { font-size:clamp(44px,9vw,104px); line-height:1; letter-spacing:-.03em; }
+.theme-graphic .section-heading h2 span { display:block; color:#e5087e; }
+.theme-graphic .design-card, .theme-graphic .skill-card { border:2px solid #141414; border-radius:0; }
+.theme-graphic .design-card:hover, .theme-graphic .design-card:focus-visible { transform:translate(-6px,-6px); box-shadow:6px 6px 0 #00a6d6, 12px 12px 0 #ffd400; }
+.theme-graphic .contact-box { background:#e5087e; border:0; border-radius:0; }
+.theme-graphic .contact-box p { color:#fff; }
+.theme-graphic .btn, .theme-graphic .modal-content { border-radius:0; }
+
+/* ===== Web: night-time browser (navy, cyan) ===== */
+body.theme-web { --wine:#07111f; --burgundy:#07111f; --header:#07111f; --cream:#0b1728; --orange:#38d5ff; --orange-dark:#38d5ff; --white:#fff; --muted:#a9bbd0; --border:#24405f; color:#eaf4ff; }
+.theme-web header .logo span { color:#38d5ff; }
+.theme-web .hero { background:linear-gradient(rgba(56,213,255,.08) 1px,transparent 1px) 0 0/40px 40px, linear-gradient(90deg,rgba(56,213,255,.08) 1px,transparent 1px) 0 0/40px 40px, #07111f; }
+.theme-web .hero h1 span { font-family:"Poppins",sans-serif; font-style:normal; color:#38d5ff; }
+.theme-web .hero-subtitle { color:#38d5ff; }
+.theme-web .hero-btn, .theme-web .visit { background:#38d5ff; color:#07111f; }
+.theme-web .tours { background:#0b1728; }
+.theme-web .about { background:#07111f; }
+.theme-web .nav-links.active { background:#12263f; }
+.theme-web .tour-card { border-color:var(--border); background:#12263f; padding-top:32px; }
+.theme-web .tour-card::before { content:""; position:absolute; top:12px; left:14px; width:9px; height:9px; border-radius:50%; background:#ff6159; box-shadow:15px 0 #ffbd2e, 30px 0 #28c941; }
+.theme-web .tour-card:hover { box-shadow:0 0 0 1px #38d5ff, 0 18px 40px rgba(56,213,255,.2); }
+.theme-web footer { background:#050c16; }
+
+/* ===== UX/UI: design canvas (dot grid, violet, selection frame) ===== */
+body.theme-ux { background:radial-gradient(#cfcde0 1.2px,transparent 1.2px) 0 0/22px 22px #f4f4f8; color:#1e1b2e; }
+.theme-ux .top { background:#1e1b2e; }
+.theme-ux .brand span { color:#b7a6ff; }
+.theme-ux .pill a[aria-current="page"] { background:#6c47ff; }
+.theme-ux .eyebrow, .theme-ux h1 span { color:#6c47ff; }
+.theme-ux .intro h1 + p, .theme-ux .card-info p, .theme-ux footer { color:#5d5973; }
+.theme-ux .card { overflow:visible; position:relative; border-color:#dddbea; border-radius:18px; padding:10px; }
+.theme-ux .card img { border-radius:10px; }
+.theme-ux .card::after { content:""; position:absolute; inset:-5px; border:2px solid #6c47ff; opacity:0; pointer-events:none; transition:opacity .25s;
+  background:linear-gradient(#6c47ff 0 0) 0 0, linear-gradient(#6c47ff 0 0) 100% 0, linear-gradient(#6c47ff 0 0) 0 100%, linear-gradient(#6c47ff 0 0) 100% 100%;
+  background-size:9px 9px; background-repeat:no-repeat; }
+.theme-ux .card:hover::after, .theme-ux .card:focus-visible::after { opacity:1; }
+.theme-ux .card:hover .card-info span { background:#6c47ff; }
+.theme-ux a:focus-visible { outline-color:#6c47ff; }

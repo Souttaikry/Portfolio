@@ -1,81 +1,122 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Design Projects | Sout Taikry</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../css/figma.css">
-</head>
-<body>
-    <header class="top">
-        <a href="../index.html" class="brand">Sout <span>Taikry</span></a>
-        <nav class="pill" aria-label="Main">
-            <a href="../index.html">Home</a>
-            <a href="../index.html#services">Services</a>
-            <a href="#projects">Projects</a>
-        </nav>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/figma.css" />
+    <script src="../js/anim.js" defer></script>
+    <link rel="stylesheet" href="../css/transitions.css" />
+    <link rel="stylesheet" href="../css/brand.css" />
+    <link rel="stylesheet" href="../css/nav.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="site-nav">
+        <a href="../index.html" class="site-logo">Sout <span>Taikry</span></a>
+        <button
+          class="site-toggle"
+          id="navToggle"
+          aria-label="Menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <ul class="site-links" id="siteLinks">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="design.html">Design</a></li>
+          <li><a href="website.html">Website</a></li>
+          <li><a href="figma.html" aria-current="page">Figma</a></li>
+          <li><a href="video_animition.html">Animation</a></li>
+        </ul>
+      </nav>
     </header>
 
     <main id="projects">
-        <div class="intro">
-            <p class="eyebrow">MY WORK</p>
-            <h1>Design <span>Projects</span></h1>
-            <p>A selection of my product and interface design work. Click any project to explore more details.</p>
-        </div>
+      <div class="intro">
+        <p class="eyebrow">MY WORK</p>
+        <h1>UX/UI <span>Projects</span></h1>
+        <p>
+          A selection of my product and interface design work. Click any project
+          to explore more details.
+        </p>
+      </div>
 
-        <div class="gallery">
-            <a class="card" href="https://www.figma.com/proto/RE3DBKGBRPLhw0wfRhY4r0/Untitled?node-id=1-447&page-id=0%3A1&starting-point-node-id=1%3A378&t=G5qalpVkK8RVbJyD-1" target="_blank" rel="noopener noreferrer">
-                <img src="../images/add_tk.jpg" alt="Creative Artwork">
-                <div class="card-info">
-                    <div><p>Graphic Design</p><h2>Creative Artwork</h2></div>
-                    <span aria-hidden="true">↗</span>
-                </div>
-            </a>
+      <div class="gallery">
+        <a
+          class="card"
+          href="https://www.figma.com/proto/RE3DBKGBRPLhw0wfRhY4r0/Untitled?node-id=1-447&page-id=0%3A1&starting-point-node-id=1%3A378&t=G5qalpVkK8RVbJyD-1"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="../images/add_tk.jpg" alt="Creative Artwork" />
+          <div class="card-info">
+            <div>
+              <p>Graphic Design</p>
+              <h2>Creative Artwork</h2>
+            </div>
+            <span aria-hidden="true">↗</span>
+          </div>
+        </a>
 
-            <a class="card" href="https://www.figma.com/proto/0iJVUd2KdFgPDU0c0HldPa/cinema?node-id=157-2817&viewport=-145%2C525%2C0.25&t=VdWT4VhkoE27luhd-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A6&show-proto-sidebar=1&page-id=0%3A1" target="_blank" rel="noopener noreferrer">
-                <img src="../images/coffee_moon.jpg" alt="Coffee Branding">
-                <div class="card-info">
-                    <div><p>Coffee Moon</p><h2>Coffee Branding</h2>
-                        <p>Noted: requit active before view</p>
-                    </div>
-                    <span aria-hidden="true">↗</span>
-                    
-                </div>
-            </a>
+        <a
+          class="card"
+          href="https://www.figma.com/proto/0iJVUd2KdFgPDU0c0HldPa/cinema?node-id=157-2817&viewport=-145%2C525%2C0.25&t=VdWT4VhkoE27luhd-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A6&show-proto-sidebar=1&page-id=0%3A1"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="../images/coffee_moon.jpg" alt="Coffee Branding" />
+          <div class="card-info">
+            <div>
+              <p>Coffee Moon</p>
+              <h2>Coffee Branding</h2>
+              <p>Note: access required</p>
+            </div>
+            <span aria-hidden="true">↗</span>
+          </div>
+        </a>
 
-            <a class="card" href="https://www.figma.com/proto/0F6M3SW7QpFTHOpPEloIxU/Project-Final-UX-UI?node-id=5-14&page-id=0%3A1&starting-point-node-id=2%3A113&t=MRnxq5NcoiXGySd2-1" target="_blank" rel="noopener noreferrer">
-                <img src="../images/drink_photoshots.jpg" alt="Drink Photoshoot">
-                <div class="card-info">
-                    <div><p>Drink Photography</p><h2>Drink Photoshoot</h2></div>
-                    <span aria-hidden="true">↗</span>
-                </div>
-            </a>
+        <a
+          class="card"
+          href="https://www.figma.com/proto/0F6M3SW7QpFTHOpPEloIxU/Project-Final-UX-UI?node-id=5-14&page-id=0%3A1&starting-point-node-id=2%3A113&t=MRnxq5NcoiXGySd2-1"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="../images/drink_photoshots.jpg" alt="Drink Photoshoot" />
+          <div class="card-info">
+            <div>
+              <p>Drink Photography</p>
+              <h2>Drink Photoshoot</h2>
+            </div>
+            <span aria-hidden="true">↗</span>
+          </div>
+        </a>
 
-            <a class="card" href="https://www.figma.com/proto/u1Ew02MmnEpkYiqz0sH7WU/Smart-Nas--Final-?node-id=501-2929&page-id=1%3A5&starting-point-node-id=501%3A3646&t=04yuI7C9GdPgQv83-1" target="_blank" rel="noopener noreferrer">
-                <img src="../images/drink_photoshots.jpg" alt="Drink Photoshoot">
-                <div class="card-info">
-                    <div><p>Drink Photography</p><h2>Drink Photoshoot</h2></div>
-                    <span aria-hidden="true">↗</span>
-                </div>
-            </a>
-
-        
-        </div>
-
-        <button class="more" id="more" type="button">View All Projects</button>
+        <a
+          class="card"
+          href="https://www.figma.com/proto/u1Ew02MmnEpkYiqz0sH7WU/Smart-Nas--Final-?node-id=501-2929&page-id=1%3A5&starting-point-node-id=501%3A3646&t=04yuI7C9GdPgQv83-1"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="../images/drink_photoshots.jpg" alt="Smart NAS project" />
+          <div class="card-info">
+            <div>
+              <p>UI/UX Design</p>
+              <h2>Smart NAS</h2>
+            </div>
+            <span aria-hidden="true">↗</span>
+          </div>
+        </a>
+      </div>
     </main>
 
     <footer>© 2026 Sout Taikry. All Rights Reserved.</footer>
-
-    <script>
-        const more = document.getElementById("more");
-        more.addEventListener("click", () => {
-            document.querySelectorAll(".is-hidden").forEach(c => c.classList.remove("is-hidden"));
-            more.remove();
-        });
-    </script>
-</body>
+  </body>
+  <script src="../js/nav.js" defer></script>
 </html>

@@ -1,426 +1,1052 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Design portfolio and projects by Sout Taikry.">
+    <meta
+      name="description"
+      content="Design portfolio and projects by Sout Taikry."
+    />
 
     <title>Design | Sout Taikry</title>
-    <link rel="stylesheet" href="../css/index.css">
-    <link rel="stylesheet" href="../css/design.css">
+    <link rel="stylesheet" href="../css/design.css" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
 
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-</head>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="../js/anim.js" defer></script>
+    <link rel="stylesheet" href="../css/transitions.css" />
+    <link rel="stylesheet" href="../css/brand.css" />
+    <link rel="stylesheet" href="../css/nav.css" />
+  </head>
 
-<body>
-
+  <body>
     <!-- HEADER -->
-    <header>
-        <nav class="navbar">
-
-            <a href="/" class="logo">
-                Sout <span>Taikry</span>
-            </a>
-
-            <ul class="nav-links" id="navLinks">
-                <li><a href="/">Home</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#approach">Projects</a></li>
-            </ul>
-
-            <div class="nav-actions">
-                <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
-                    ☰
-                </button>
-            </div>
-
-        </nav>
+    <header class="site-header">
+      <nav class="site-nav">
+        <a href="../index.html" class="site-logo">Sout <span>Taikry</span></a>
+        <button
+          class="site-toggle"
+          id="navToggle"
+          aria-label="Menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <ul class="site-links" id="siteLinks">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="design.html">Design</a></li>
+          <li><a href="website.html">Website</a></li>
+          <li><a href="figma.html">Figma</a></li>
+          <li><a href="video_animition.html">Animation</a></li>
+        </ul>
+      </nav>
     </header>
 
-
     <main>
-
-        <!-- DESIGN PROJECTS -->
-        <section class="section" id="approach">
-
-            <div class="section-heading">
-                <p>MY WORK</p>
-                <h2>Design <span>Projects</span></h2>
-            </div>
-
-            <p class="design-intro">
-                A selection of my product and interface design work.
-                Click any project to explore more details.
-            </p>
-
-            <div class="design-gallery">
-
-                <!-- PROJECT 1: ADD TK -->
-                <article class="design-card" tabindex="0" role="button"
-                    data-description="A creative graphic design project showcasing visual creativity, composition, and modern graphic elements."
-                    data-tools="Photoshop, Illustrator, Graphic Design">
-                    <div class="design-card-preview">
-                        <img src="/images/add_tk.jpg" alt="Add TK Design">
-                    </div>
-                    <div class="design-card-info">
-                        <div>
-                            <p>Graphic Design</p>
-                            <h3>Creative Artwork</h3>
-                        </div>
-                        <span>↗</span>
-                    </div>
-                </article>
-
-                
-
-                
-
-                <!-- PROJECT 4: COFFEE MOON -->
-                <article class="design-card" tabindex="0" role="button"
-                    data-description="A creative coffee branding project focusing on product presentation, warm color palettes, and modern brand identity."
-                    data-tools="Photoshop, Illustrator, Branding">
-                    <div class="design-card-preview">
-                        <img src="/images/coffee_moon.jpg" alt="Coffee Moon">
-                    </div>
-                    <div class="design-card-info">
-                        <div>
-                            <p>Coffee Moon</p>
-                            <h3>Coffee Branding</h3>
-                        </div>
-                        <span>↗</span>
-                    </div>
-                </article>
-
-                
-
-                <!-- PROJECT 6: DRINK PHOTOSHOOT -->
-                <article class="design-card" tabindex="0" role="button"
-                    data-description="A beverage photography project focusing on product presentation, lighting, color balance, and creative composition."
-                    data-tools="Photoshop, Photography, Photo Editing">
-                    <div class="design-card-preview">
-                        <img src="/images/drink_photoshots.jpg" alt="Drink Photoshoot">
-                    </div>
-                    <div class="design-card-info">
-                        <div>
-                            <p>Drink Photography</p>
-                            <h3>Drink Photoshoot</h3>
-                        </div>
-                        <span>↗</span>
-                    </div>
-                </article>
-
-                <!-- PROJECT 7: DRINK 1 -->
-                <article class="design-card" tabindex="0" role="button"
-                    data-description="A beverage photography composition featuring creative styling, lighting, and professional product presentation."
-                    data-tools="Photoshop, Photography">
-                    <div class="design-card-preview">
-                        <img src="/images/drink1.jpeg" alt="Drink Photography 1">
-                    </div>
-                    <div class="design-card-info">
-                        <div>
-                            <p>Beverage Photography</p>
-                            <h3>Drink Visual 01</h3>
-                        </div>
-                        <span>↗</span>
-                    </div>
-                </article>
-
-                <!-- PROJECT 8: DRINK 2 -->
-                <article class="design-card" tabindex="0" role="button"
-                    data-description="A creative drink photography project exploring composition, color harmony, and attractive product styling."
-                    data-tools="Photoshop, Photography">
-                    <div class="design-card-preview">
-                        <img src="/images/drink2.jpeg" alt="Drink Photography 2">
-                    </div>
-                    <div class="design-card-info">
-                        <div>
-                            <p>Beverage Photography</p>
-                            <h3>Drink Visual 02</h3>
-                        </div>
-                        <span>↗</span>
-                    </div>
-                </article>
-
-                <!-- PROJECT 9: FIREWALL -->
-                <article class="design-card" tabindex="0" role="button"
-                    data-description="A visual design project presenting firewall and network security concepts through digital graphics."
-                    data-tools="Photoshop, Graphic Design">
-                    <div class="design-card-preview">
-                        <img src="/images/firewall.jpg" alt="Firewall Design">
-                    </div>
-                    <div class="design-card-info">
-                        <div>
-                            <p>Digital Design</p>
-                            <h3>Firewall Artwork</h3>
-                        </div>
-                        <span>↗</span>
-                    </div>
-                </article>
-
-                <!-- PROJECT 10: FOOD -->
-                <article class="design-card" tabindex="0" role="button"
-                    data-description="A food photography project focusing on appetizing presentation, creative styling, and visual composition."
-                    data-tools="Photoshop, Photography">
-                    <div class="design-card-preview">
-                        <img src="/images/food.jpeg" alt="Food Photography">
-                    </div>
-                    <div class="design-card-info">
-                        <div>
-                            <p>Food Photography</p>
-                            <h3>Food Visual</h3>
-                        </div>
-                        <span>↗</span>
-                    </div>
-                </article>
-
-                <!-- PROJECT 11: HOLIDAY -->
-                <article class="design-card" tabindex="0" role="button"
-                    data-description="A holiday-themed graphic design project featuring seasonal creativity, visual storytelling, and festive composition."
-                    data-tools="Photoshop, Illustrator, Graphic Design">
-                    <div class="design-card-preview">
-                        <img src="/images/holiday.jpeg" alt="Holiday Design">
-                    </div>
-                    <div class="design-card-info">
-                        <div>
-                            <p>Seasonal Design</p>
-                            <h3>Holiday Artwork</h3>
-                        </div>
-                        <span>↗</span>
-                    </div>
-                </article>
-
-                <!-- PROJECT 12: LOGO -->
-                <article class="design-card" tabindex="0" role="button"
-                    data-description="A logo design project focused on visual identity, typography, simplicity, and brand recognition."
-                    data-tools="Illustrator, Branding, Logo Design">
-                    <div class="design-card-preview">
-                        <img src="/images/logo.jpg" alt="Logo Design">
-                    </div>
-                    <div class="design-card-info">
-                        <div>
-                            <p>Brand Identity</p>
-                            <h3>Logo Design</h3>
-                        </div>
-                        <span>↗</span>
-                    </div>
-                </article>
-
-                <!-- PROJECT 13: NEW MENU -->
-                <article class="design-card" tabindex="0" role="button"
-                    data-description="A menu design project focusing on typography, information layout, visual hierarchy, and attractive presentation."
-                    data-tools="Photoshop, Illustrator, Layout Design">
-                    <div class="design-card-preview">
-                        <img src="/images/new%20menu.jpg" alt="Menu Design">
-                    </div>
-                    <div class="design-card-info">
-                        <div>
-                            <p>Editorial Design</p>
-                            <h3>Menu Design</h3>
-                        </div>
-                        <span>↗</span>
-                    </div>
-                </article>
-
-                <!-- PROJECT 14: PHNOM -->
-                <article class="design-card" tabindex="0" role="button"
-                    data-description="A creative visual project inspired by Phnom Penh, exploring photography, city atmosphere, and visual storytelling."
-                    data-tools="Photoshop, Photography">
-                    <div class="design-card-preview">
-                        <img src="/images/phnom.jpeg" alt="Phnom Penh">
-                    </div>
-                    <div class="design-card-info">
-                        <div>
-                            <p>Photography</p>
-                            <h3>Phnom Penh</h3>
-                        </div>
-                        <span>↗</span>
-                    </div>
-                </article>
-
-                <!-- PROJECT 15: PHOTOSHOP 2 -->
-                <article class="design-card" tabindex="0" role="button"
-                    data-description="A digital photo manipulation project showcasing creative editing, image composition, and visual effects."
-                    data-tools="Adobe Photoshop, Photo Manipulation">
-                    <div class="design-card-preview">
-                        <img src="/images/photoshops2.jpg" alt="Photoshop Artwork">
-                    </div>
-                    <div class="design-card-info">
-                        <div>
-                            <p>Photo Manipulation</p>
-                            <h3>Creative Photoshop</h3>
-                        </div>
-                        <span>↗</span>
-                    </div>
-                </article>
-
-                <!-- PROJECT 16: KENZ -->
-                <article class="design-card" tabindex="0" role="button"
-                    data-description="A product design project for KENZ, focusing on product presentation, branding, and attractive promotional visuals."
-                    data-tools="Photoshop, Product Photography, Branding">
-                    <div class="design-card-preview">
-                        <img src="/images/Product_kenz.png" alt="KENZ Product Design">
-                    </div>
-                    <div class="design-card-info">
-                        <div>
-                            <p>KENZ</p>
-                            <h3>Product Design</h3>
-                        </div>
-                        <span>↗</span>
-                    </div>
-                </article>
-
-                
-
-                <!-- PROJECT 18: WINSOU -->
-                <article class="design-card" tabindex="0" role="button"
-                    data-description="A creative visual branding project exploring graphic elements, product presentation, and brand communication."
-                    data-tools="Photoshop, Illustrator, Branding">
-                    <div class="design-card-preview">
-                        <img src="/images/winsou.jpeg" alt="Winsou Design">
-                    </div>
-                    <div class="design-card-info">
-                        <div>
-                            <p>Brand Design</p>
-                            <h3>Winsou Project</h3>
-                        </div>
-                        <span>↗</span>
-                    </div>
-                </article>
-
-                <!-- PROJECT 18: WINSOU -->
-                <article class="design-card" tabindex="0" role="button"
-                    data-description="A creative visual branding project exploring graphic elements, product presentation, and brand communication."
-                    data-tools="Photoshop, Illustrator, Branding">
-                    <div class="design-card-preview">
-                        <img src="/images/logo_coffee.jpg" alt="brandinglogo">
-                    </div>
-                    <div class="design-card-info">
-                        <div>
-                            <p>Branding Coffee</p>
-                            <h3>23cafe shop</h3>
-                        </div>
-                        <span>↗</span>
-                    </div>
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- SERVICES -->
-        <section class="section" id="services">
-
-            <div class="section-heading">
-                <p>WHAT I DO</p>
-                <h2>Design <span>Services</span></h2>
-            </div>
-
-            <div class="skills-container">
-
-                <article class="skill-card">
-                    <h3>UI Design</h3>
-                    <p>
-                        Clean, consistent interfaces for web
-                        and mobile products.
-                    </p>
-                </article>
-
-                <article class="skill-card">
-                    <h3>UX Design</h3>
-                    <p>
-                        User-focused flows and thoughtful
-                        interaction patterns.
-                    </p>
-                </article>
-
-                <article class="skill-card">
-                    <h3>Prototyping</h3>
-                    <p>
-                        Clickable concepts to communicate
-                        and test ideas early.
-                    </p>
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- CONTACT -->
-        <section class="section">
-
-            <div class="contact-box">
-
-                <h3>Have a design project in mind?</h3>
-
-                <p>
-                    Let's turn your idea into a useful digital experience.
-                </p>
-
-                <a class="btn primary" href="mailto:your-email@example.com">
-                    Get in touch
-                </a>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- PROJECT DETAIL MODAL -->
-    <div class="project-modal"
-        id="projectModal"
-        aria-hidden="true">
-
-        <div class="modal-content"
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="modalTitle">
-
-            <button class="modal-close"
-                id="modalClose"
-                aria-label="Close project details">
-                &times;
-            </button>
-
-            <div class="modal-image">
-                <img id="modalImage" src="" alt="">
-            </div>
-
-            <div class="modal-info">
-
-                <p class="modal-category" id="modalCategory"></p>
-
-                <h2 id="modalTitle"></h2>
-
-                <p class="modal-description" id="modalDescription"></p>
-
-                <div class="modal-tools">
-                    <h4>Tools & Technologies</h4>
-                    <p id="modalTools"></p>
-                </div>
-
-                <button class="btn primary" id="modalDone">
-                    Close Project
-                </button>
-
-            </div>
-
+      <!-- DESIGN PROJECTS -->
+      <section class="section" id="approach">
+        <div class="section-heading">
+          <p>MY WORK</p>
+          <h2>Design <span>Projects</span></h2>
         </div>
 
+        <p class="design-intro">
+          A selection of my product and interface design work. Click any project
+          to explore more details.
+        </p>
+
+        <div class="design-filters" role="group" aria-label="Project categories">
+          <button type="button" data-filter="all" aria-pressed="true">All work <span>34</span></button>
+          <button type="button" data-filter="banner" aria-pressed="false">Banners <span>3</span></button>
+          <button type="button" data-filter="food" aria-pressed="false">Food &amp; drink <span>9</span></button>
+          <button type="button" data-filter="promo" aria-pressed="false">Promotions <span>10</span></button>
+          <button type="button" data-filter="festival" aria-pressed="false">Festival &amp; tribute <span>4</span></button>
+          <button type="button" data-filter="aware" aria-pressed="false">Awareness <span>4</span></button>
+          <button type="button" data-filter="edu" aria-pressed="false">Education <span>2</span></button>
+          <button type="button" data-filter="brand" aria-pressed="false">Branding &amp; logo <span>2</span></button>
+        </div>
+
+        <div class="design-gallery">
+          <!-- PROJECT 1: ADD TK -->
+          <article
+            class="design-card"
+            tabindex="0"
+            role="button"
+            data-category="promo"
+            data-description="A creative graphic design project showcasing visual creativity, composition, and modern graphic elements."
+            data-tools="Photoshop, Illustrator, Graphic Design"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1280 / 1280">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/add_tk.jpg"
+                alt="Add TK Design"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Graphic Design</p>
+                <h3>Creative Artwork</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <!-- PROJECT 4: COFFEE MOON -->
+          <article
+            class="design-card"
+            tabindex="0"
+            role="button"
+            data-category="food"
+            data-description="A creative coffee branding project focusing on product presentation, warm color palettes, and modern brand identity."
+            data-tools="Photoshop, Illustrator, Branding"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1280 / 1280">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/coffee_moon.jpg"
+                alt="Coffee Moon"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Coffee Moon</p>
+                <h3>Coffee Branding</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <!-- PROJECT 6: DRINK PHOTOSHOOT -->
+          <article
+            class="design-card"
+            tabindex="0"
+            role="button"
+            data-category="food"
+            data-description="A beverage photography project focusing on product presentation, lighting, color balance, and creative composition."
+            data-tools="Photoshop, Photography, Photo Editing"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 720 / 1280">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/drink_photoshots.jpg"
+                alt="Drink Photoshoot"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Drink Photography</p>
+                <h3>Drink Photoshoot</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <!-- PROJECT 7: DRINK 1 -->
+          <article
+            class="design-card"
+            tabindex="0"
+            role="button"
+            data-category="food"
+            data-description="A beverage photography composition featuring creative styling, lighting, and professional product presentation."
+            data-tools="Photoshop, Photography"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1024 / 1280">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/drink1.jpeg"
+                alt="Drink Photography 1"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Beverage Photography</p>
+                <h3>Drink Visual 01</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <!-- PROJECT 8: DRINK 2 -->
+          <article
+            class="design-card"
+            tabindex="0"
+            role="button"
+            data-category="food"
+            data-description="A creative drink photography project exploring composition, color harmony, and attractive product styling."
+            data-tools="Photoshop, Photography"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 990 / 1400">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/drink2.jpeg"
+                alt="Drink Photography 2"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Beverage Photography</p>
+                <h3>Drink Visual 02</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <!-- PROJECT 9: FIREWALL -->
+          <article
+            class="design-card"
+            tabindex="0"
+            role="button"
+            data-category="aware"
+            data-description="A visual design project presenting firewall and network security concepts through digital graphics."
+            data-tools="Photoshop, Graphic Design"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1280 / 1280">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/firewall.jpg"
+                alt="Firewall Design"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Digital Design</p>
+                <h3>Firewall Artwork</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <!-- PROJECT 10: FOOD -->
+          <article
+            class="design-card"
+            tabindex="0"
+            role="button"
+            data-category="food"
+            data-description="A food photography project focusing on appetizing presentation, creative styling, and visual composition."
+            data-tools="Photoshop, Photography"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1280 / 1280">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/food.jpeg"
+                alt="Food Photography"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Food Photography</p>
+                <h3>Food Visual</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <!-- PROJECT 11: HOLIDAY -->
+          <article
+            class="design-card"
+            tabindex="0"
+            role="button"
+            data-category="promo"
+            data-description="A holiday-themed graphic design project featuring seasonal creativity, visual storytelling, and festive composition."
+            data-tools="Photoshop, Illustrator, Graphic Design"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1080 / 1080">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/holiday.jpg"
+                alt="Holiday Design"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Seasonal Design</p>
+                <h3>Holiday Artwork</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <!-- PROJECT 12: LOGO -->
+          <article
+            class="design-card"
+            tabindex="0"
+            role="button"
+            data-category="brand"
+            data-description="A logo design project focused on visual identity, typography, simplicity, and brand recognition."
+            data-tools="Illustrator, Branding, Logo Design"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1280 / 677">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/logo.jpg"
+                alt="Logo Design"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Brand Identity</p>
+                <h3>Logo Design</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <!-- PROJECT 13: NEW MENU -->
+          <article
+            class="design-card"
+            tabindex="0"
+            role="button"
+            data-category="food"
+            data-description="A menu design project focusing on typography, information layout, visual hierarchy, and attractive presentation."
+            data-tools="Photoshop, Illustrator, Layout Design"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1400 / 933">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/new%20menu.jpg"
+                alt="Menu Design"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Editorial Design</p>
+                <h3>Menu Design</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <!-- PROJECT 14: PHNOM -->
+          <article
+            class="design-card"
+            tabindex="0"
+            role="button"
+            data-category="festival"
+            data-description="A creative visual project inspired by Phnom Penh, exploring photography, city atmosphere, and visual storytelling."
+            data-tools="Photoshop, Photography"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1280 / 1280">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/phnom.jpeg"
+                alt="Phnom Penh"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Photography</p>
+                <h3>Phnom Penh</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <!-- PROJECT 15: PHOTOSHOP 2 -->
+          <article
+            class="design-card"
+            tabindex="0"
+            role="button"
+            data-category="food"
+            data-description="A digital photo manipulation project showcasing creative editing, image composition, and visual effects."
+            data-tools="Adobe Photoshop, Photo Manipulation"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 960 / 1280">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/photoshops2.jpg"
+                alt="Photoshop Artwork"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Photo Manipulation</p>
+                <h3>Creative Photoshop</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <!-- PROJECT 16: KENZ -->
+          <article
+            class="design-card"
+            tabindex="0"
+            role="button"
+            data-category="promo"
+            data-description="A product design project for KENZ, focusing on product presentation, branding, and attractive promotional visuals."
+            data-tools="Photoshop, Product Photography, Branding"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1200 / 1280">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/Product_kenz.png"
+                alt="KENZ Product Design"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>KENZ</p>
+                <h3>Product Design</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <!-- PROJECT 18: WINSOU -->
+          <article
+            class="design-card"
+            tabindex="0"
+            role="button"
+            data-category="promo"
+            data-description="A creative visual branding project exploring graphic elements, product presentation, and brand communication."
+            data-tools="Photoshop, Illustrator, Branding"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1280 / 1280">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/winsou.jpeg"
+                alt="Winsou Design"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Brand Design</p>
+                <h3>Winsou Project</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <!-- PROJECT 18: WINSOU -->
+          <article
+            class="design-card"
+            tabindex="0"
+            role="button"
+            data-category="brand"
+            data-description="A creative visual branding project exploring graphic elements, product presentation, and brand communication."
+            data-tools="Photoshop, Illustrator, Branding"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1400 / 1400">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/logo_coffee.jpg"
+                alt="brandinglogo"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Branding Coffee</p>
+                <h3>23cafe shop</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article
+            class="design-card artwork-card"
+            tabindex="0"
+            role="button"
+            data-category="food"
+            data-description="A dessert promotion featuring coconut sticky rice and durian, arranged as a tempting paired offer for The Cake."
+            data-tools="Photoshop, Product Design, Advertising"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1161 / 1451">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/Promotion.jpg"
+                alt="The Cake coconut sticky rice and durian promotion"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Food &amp; Beverage Campaign</p>
+                <h3>Coco Durian Combo</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article
+            class="design-card artwork-card"
+            tabindex="0"
+            role="button"
+            data-category="food"
+            data-description="A festive dessert poster for The Cake, pairing coconut sticky rice with bright fruit illustrations and bakery branding."
+            data-tools="Photoshop, Product Design, Advertising"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1161 / 1451">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/the%20cake.jpg"
+                alt="Festive coconut dessert poster for The Cake"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Bakery Branding</p>
+                <h3>The Cake Dessert Poster</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article
+            class="design-card artwork-card"
+            tabindex="0"
+            role="button"
+            data-category="festival"
+            data-description="A V2 Education tribute composition combining Khmer typography, portraits, and Cambodian commemorative imagery."
+            data-tools="Photoshop, Graphic Design, Typography"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1284 / 1263">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/IMG_5844.PNG"
+                alt="V2 Education commemorative tribute poster"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Education Campaign</p>
+                <h3>V2 Education Tribute</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article
+            class="design-card artwork-card"
+            tabindex="0"
+            role="button"
+            data-category="promo"
+            data-description="A bold AekongNet internet advertisement centered on a 60 Mbps offer, with creators and social media visuals."
+            data-tools="Photoshop, Advertising, Social Media Design"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1284 / 1275">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/IMG_5845.PNG"
+                alt="AekongNet 60 Mbps internet advertisement"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Telecom Promotion</p>
+                <h3>AekongNet 60 Mbps</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article
+            class="design-card artwork-card"
+            tabindex="0"
+            role="button"
+            data-category="festival"
+            data-description="A warm-toned food campaign featuring a traditional meal set with a metal tiffin, banana leaves, and prepared dishes."
+            data-tools="Photoshop, Product Design, Advertising"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1284 / 1850">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/IMG_5847.PNG"
+                alt="Traditional meal and tiffin food campaign"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Food Promotion</p>
+                <h3>Traditional Meal Campaign</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article
+            class="design-card artwork-card"
+            tabindex="0"
+            role="button"
+            data-category="banner"
+            data-description="A lively Winsou retail campaign using a lion-dance mascot, colorful products, and a 1.1 sale theme."
+            data-tools="Photoshop, Advertising, Campaign Design"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1284 / 557">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/IMG_5848.PNG"
+                alt="Winsou 1.1 retail campaign with lion-dance mascot"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Retail Promotion</p>
+                <h3>Winsou 1.1 Festival</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article
+            class="design-card artwork-card"
+            tabindex="0"
+            role="button"
+            data-category="promo"
+            data-description="A Cambodian produce campaign featuring a farmer with pumpkins, a national flag, and a bold orange sale banner."
+            data-tools="Photoshop, Product Promotion, Advertising"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1284 / 1279">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/IMG_5836.PNG"
+                alt="Cambodian pumpkin harvest promotion"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Produce Promotion</p>
+                <h3>Pumpkin Harvest Promotion</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article
+            class="design-card artwork-card"
+            tabindex="0"
+            role="button"
+            data-category="promo"
+            data-description="A social campaign promoting a Winsou TikTok follow-and-win offer, featuring a tote bag and a phone mockup."
+            data-tools="Photoshop, Social Media Design, Advertising"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1284 / 1280">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/IMG_5837.PNG"
+                alt="Winsou TikTok tote bag campaign"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Social Media Campaign</p>
+                <h3>Winsou TikTok Tote Bag</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article
+            class="design-card artwork-card"
+            tabindex="0"
+            role="button"
+            data-category="promo"
+            data-description="A Winsou sale graphic presenting a coordinated collection of ceramic bowls in a bright, high-impact retail layout."
+            data-tools="Photoshop, Product Design, Advertising"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1284 / 1276">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/IMG_5838.PNG"
+                alt="Winsou ceramic bowl collection sale graphic"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Product Promotion</p>
+                <h3>Winsou Ceramic Bowls</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article
+            class="design-card artwork-card"
+            tabindex="0"
+            role="button"
+            data-category="promo"
+            data-description="A colorful Winsou product advertisement showcasing playful illustrated mugs against a warm seasonal background."
+            data-tools="Photoshop, Product Design, Advertising"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1284 / 1273">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/IMG_5839.PNG"
+                alt="Winsou illustrated mug collection advertisement"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Product Promotion</p>
+                <h3>Winsou Smiley Mugs</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article
+            class="design-card artwork-card"
+            tabindex="0"
+            role="button"
+            data-category="promo"
+            data-description="A retail product visual featuring a gift box filled with assorted mugs, framed by Winsou's red-and-orange campaign styling."
+            data-tools="Photoshop, Graphic Design, Commemorative Design"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1284 / 1279">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/IMG_5840.PNG"
+                alt="Winsou boxed mug gift set"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Product Promotion</p>
+                <h3>Winsou Mug Gift Set</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article
+            class="design-card artwork-card"
+            tabindex="0"
+            role="button"
+            data-category="festival"
+            data-description="A Cambodian commemorative poster combining the national flag, a golden monument, and a black ribbon motif."
+            data-tools="Photoshop, Graphic Design, Commemorative Design"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1284 / 1269">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/IMG_5841.PNG"
+                alt="Cambodian commemorative poster with monument and black ribbon"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Commemorative Design</p>
+                <h3>Cambodian Tribute Poster</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article
+            class="design-card artwork-card"
+            tabindex="0"
+            role="button"
+            data-category="aware"
+            data-description="An advocacy poster using distressed Cambodian imagery and bold typography to challenge bullying."
+            data-tools="Photoshop, Photo Manipulation, Awareness Design"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1284 / 1278">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/IMG_5842.PNG"
+                alt="The Land of Bullies awareness poster"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Social Awareness</p>
+                <h3>The Land of Bullies</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article
+            class="design-card artwork-card"
+            tabindex="0"
+            role="button"
+            data-category="aware"
+            data-description="A humanitarian awareness poster calling for the protection of Cambodian civilians, combining documentary imagery with bold advocacy typography."
+            data-tools="Photoshop, Photo Manipulation, Awareness Design"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1284 / 1266">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/IMG_5843.PNG"
+                alt="Poster calling for protection of Cambodian civilians"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Humanitarian Awareness</p>
+                <h3>Protect Cambodian Civilians</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article
+            class="design-card artwork-card"
+            tabindex="0"
+            role="button"
+            data-category="banner"
+            data-description="A wide Winsou promotion featuring a gift box of popular products and a bright seasonal sale message."
+            data-tools="Photoshop, Advertising, Banner Design"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1284 / 558">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/IMG_5849.PNG"
+                alt="Winsou seasonal gift box promotion banner"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Retail Banner</p>
+                <h3>Winsou Seasonal Gift Box</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article
+            class="design-card artwork-card"
+            tabindex="0"
+            role="button"
+            data-category="banner"
+            data-description="A wide-format Winsou retail banner featuring an open gift box filled with assorted products and a value offer."
+            data-tools="Photoshop, Advertising, Banner Design"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1284 / 463">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/IMG_5850.PNG"
+                alt="Winsou open gift box retail banner"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Retail Banner</p>
+                <h3>Winsou Value Box Offer</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article
+            class="design-card artwork-card"
+            tabindex="0"
+            role="button"
+            data-category="aware"
+            data-description="A close portrait study emphasizing the subject's expression, facial detail, and natural light."
+            data-tools="Photography, Portraiture, Photo Editing"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 1080 / 1080">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/IMG_5851.JPG"
+                alt="Close portrait of an elderly woman"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Portrait Photography</p>
+                <h3>Documentary Portrait</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+          
+          <article
+            class="design-card artwork-card"
+            tabindex="0"
+            role="button"
+            data-category="edu"
+            data-description="A V2 Education enrollment poster introducing the i-DO style with a student portrait, bright yellow accents, and course information."
+            data-tools="Photoshop, Education Branding, Poster Design"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 2000 / 2000">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/IDO%20NEW%20STYLE.jpg"
+                alt="V2 Education i-DO student enrollment poster"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Education Branding</p>
+                <h3>V2 Education i-DO</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article
+            class="design-card artwork-card"
+            tabindex="0"
+            role="button"
+            data-category="edu"
+            data-description="An inspirational V2 Education quote poster combining Khmer typography with a student studying and graduation imagery."
+            data-tools="Photoshop, Typography, Poster Design"
+          >
+            <div class="design-card-preview" style="aspect-ratio: 2000 / 2000">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="../images/សារជួនពរ.jpg"
+                alt="V2 Education inspirational Khmer quote poster"
+              />
+            </div>
+            <div class="design-card-info">
+              <div>
+                <p>Educational Design</p>
+                <h3>Words to Inspire</h3>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="section" id="services">
+        <div class="section-heading">
+          <p>WHAT I DO</p>
+          <h2>Design <span>Services</span></h2>
+        </div>
+
+        <div class="skills-container">
+          <article class="skill-card">
+            <h3>UI Design</h3>
+            <p>Clean, consistent interfaces for web and mobile products.</p>
+          </article>
+
+          <article class="skill-card">
+            <h3>UX Design</h3>
+            <p>User-focused flows and thoughtful interaction patterns.</p>
+          </article>
+
+          <article class="skill-card">
+            <h3>Prototyping</h3>
+            <p>Clickable concepts to communicate and test ideas early.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section">
+        <div class="contact-box">
+          <h3>Have a design project in mind?</h3>
+
+          <p>Let's turn your idea into a useful digital experience.</p>
+
+          <a class="btn primary" href="mailto:your-email@example.com">
+            Get in touch
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- PROJECT DETAIL MODAL -->
+    <div class="project-modal" id="projectModal" aria-hidden="true">
+      <div
+        class="modal-content"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+      >
+        <button
+          class="modal-close"
+          id="modalClose"
+          aria-label="Close project details"
+        >
+          &times;
+        </button>
+
+        <div class="modal-image">
+          <img id="modalImage" src="" alt="" />
+        </div>
+
+        <div class="modal-info">
+          <p class="modal-category" id="modalCategory"></p>
+
+          <h2 id="modalTitle"></h2>
+
+          <p class="modal-description" id="modalDescription"></p>
+
+          <div class="modal-tools">
+            <h4>Tools & Technologies</h4>
+            <p id="modalTools"></p>
+          </div>
+
+          <button class="btn primary" id="modalDone">Close Project</button>
+        </div>
+      </div>
     </div>
 
-
     <!-- DESIGN PAGE JAVASCRIPT ONLY -->
-    <script src="/js/design.js"></script>
-
-</body>
+    <script src="../js/design.js"></script>
+    <script>
+      document.querySelectorAll(".design-filters button").forEach((button) => {
+        button.addEventListener("click", () => {
+          const filter = button.dataset.filter;
+          document.querySelectorAll(".design-filters button").forEach((b) =>
+            b.setAttribute("aria-pressed", b === button));
+          document.querySelectorAll(".design-card").forEach((card) => {
+            card.hidden = filter !== "all" && card.dataset.category !== filter;
+            if (!card.hidden) card.classList.add("show");
+          });
+        });
+      });
+    </script>
+    <script>
+      // Size the preview box from the opened image's own shape
+      (() => {
+        const image = document.getElementById("modalImage");
+        const box = image.closest(".modal-content");
+        const fit = () => {
+          if (!image.naturalWidth) return;
+          const ratio = image.naturalWidth / image.naturalHeight;
+          const maxHeight = Math.min(window.innerHeight * 0.85, 600);
+          const maxWidth = Math.min(window.innerWidth - 40 - 380, 620);
+          const width = ratio > 1.2 ? maxWidth : Math.min(maxHeight * ratio, maxWidth);
+          box.style.setProperty("--image-width", Math.round(width) + "px");
+        };
+        image.addEventListener("load", fit);
+        window.addEventListener("resize", fit);
+      })();
+    </script>
+    <script src="../js/nav.js" defer></script>
+  </body>
 </html>

@@ -1,340 +1,265 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Video & Animation | Sout Taikry</title>
 
     <!-- CSS -->
-    <link rel="stylesheet" href="../css/video_animition.css">
+    <link rel="stylesheet" href="../css/video_animition.css" />
 
     <!-- GOOGLE FONT -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-</head>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="../js/anim.js" defer></script>
+    <link rel="stylesheet" href="../css/transitions.css" />
+    <link rel="stylesheet" href="../css/brand.css" />
+    <link rel="stylesheet" href="../css/nav.css" />
+  </head>
 
-<body>
-
+  <body>
     <!-- ================= HEADER ================= -->
 
-    <header>
-        <nav class="navbar">
-
-            <a href="/" class="logo">
-                Sout <span>Taikry</span>
-            </a>
-
-            <ul class="nav-links" id="navLinks">
-                <li><a href="/">Home</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#approach">Projects</a></li>
-            </ul>
-
-            <button class="menu-btn" id="menuBtn"
-                    aria-label="Toggle menu"
-                    aria-expanded="false">
-                ☰
-            </button>
-
-        </nav>
+    <header class="site-header">
+      <nav class="site-nav">
+        <a href="../index.html" class="site-logo">Sout <span>Taikry</span></a>
+        <button
+          class="site-toggle"
+          id="navToggle"
+          aria-label="Menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <ul class="site-links" id="siteLinks">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="design.html">Design</a></li>
+          <li><a href="website.html">Website</a></li>
+          <li><a href="figma.html">Figma</a></li>
+          <li><a href="video_animition.html">Animation</a></li>
+        </ul>
+      </nav>
     </header>
-
 
     <!-- ================= MAIN ================= -->
 
     <main>
+      <!-- VIDEO PROJECTS -->
 
-        <!-- VIDEO PROJECTS -->
+      <section class="section" id="approach">
+        <div class="section-heading">
+          <p>MY WORK</p>
 
-        <section class="section" id="approach">
+          <h2>Video &amp; <span>Animation</span></h2>
+        </div>
 
-            <div class="section-heading">
+        <p class="design-intro">
+          A selection of my video editing and animation work. Click any project
+          to watch it.
+        </p>
 
-                <p>MY WORK</p>
+        <div class="design-gallery" id="gallery"></div>
+      </section>
 
-                <h2>
-                    Video &amp; <span>Animation</span>
-                </h2>
+      <!-- ================= SERVICES ================= -->
 
-            </div>
+      <section class="section" id="services">
+        <div class="section-heading">
+          <p>WHAT I DO</p>
 
-            <p class="design-intro">
-                A selection of my video editing and animation work.
-                Click any project to watch it.
+          <h2>Video <span>Services</span></h2>
+        </div>
+
+        <div class="skills-container">
+          <article class="skill-card">
+            <div class="skill-icon">✂</div>
+
+            <h3>Video Editing</h3>
+
+            <p>Cutting, color grading and sound editing for engaging videos.</p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon">✦</div>
+
+            <h3>Motion Graphics</h3>
+
+            <p>
+              Animated text, shapes, transitions and creative logo animations.
             </p>
+          </article>
 
-            <div class="design-gallery" id="gallery"></div>
+          <article class="skill-card">
+            <div class="skill-icon">▶</div>
 
-        </section>
+            <h3>Social Media Videos</h3>
 
+            <p>Short promotional videos for products, brands and events.</p>
+          </article>
+        </div>
+      </section>
 
-        <!-- ================= SERVICES ================= -->
+      <!-- ================= CONTACT ================= -->
 
-        <section class="section" id="services">
+      <section class="section">
+        <div class="contact-box">
+          <p class="contact-label">LET'S WORK TOGETHER</p>
 
-            <div class="section-heading">
+          <h3>Have a video project in mind?</h3>
 
-                <p>WHAT I DO</p>
+          <p>Let's bring your idea to life.</p>
 
-                <h2>
-                    Video <span>Services</span>
-                </h2>
-
-            </div>
-
-            <div class="skills-container">
-
-                <article class="skill-card">
-
-                    <div class="skill-icon">✂</div>
-
-                    <h3>Video Editing</h3>
-
-                    <p>
-                        Cutting, color grading and sound editing
-                        for engaging videos.
-                    </p>
-
-                </article>
-
-
-                <article class="skill-card">
-
-                    <div class="skill-icon">✦</div>
-
-                    <h3>Motion Graphics</h3>
-
-                    <p>
-                        Animated text, shapes, transitions
-                        and creative logo animations.
-                    </p>
-
-                </article>
-
-
-                <article class="skill-card">
-
-                    <div class="skill-icon">▶</div>
-
-                    <h3>Social Media Videos</h3>
-
-                    <p>
-                        Short promotional videos for products,
-                        brands and events.
-                    </p>
-
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- ================= CONTACT ================= -->
-
-        <section class="section">
-
-            <div class="contact-box">
-
-                <p class="contact-label">LET'S WORK TOGETHER</p>
-
-                <h3>
-                    Have a video project in mind?
-                </h3>
-
-                <p>
-                    Let's bring your idea to life.
-                </p>
-
-                <a class="btn primary"
-                   href="mailto:your-email@example.com">
-
-                    Get in touch →
-
-                </a>
-
-            </div>
-
-        </section>
-
+          <a class="btn primary" href="mailto:your-email@example.com">
+            Get in touch →
+          </a>
+        </div>
+      </section>
     </main>
-
 
     <!-- ================= VIDEO POPUP ================= -->
 
     <dialog class="player" id="player">
+      <button
+        class="popup-close"
+        id="playerClose"
+        type="button"
+        aria-label="Close video"
+      >
+        ✕
+      </button>
 
-        <button class="popup-close" id="playerClose"
-                type="button" aria-label="Close video">
-            ✕
-        </button>
+      <video id="playerVideo" controls playsinline preload="none"></video>
 
-        <video
-            id="playerVideo"
-            controls
-            playsinline
-            preload="none">
-        </video>
+      <h2 id="playerTitle"></h2>
 
-        <h2 id="playerTitle"></h2>
+      <p id="playerText"></p>
 
-        <p id="playerText"></p>
-
-        <div class="video-error" id="videoError">
-            Unable to load this video.
-            Please check the video file or hosting URL.
-        </div>
-
+      <div class="video-error" id="videoError">
+        Unable to load this video. Please check the video file or hosting URL.
+      </div>
     </dialog>
-
 
     <!-- ================= JAVASCRIPT ================= -->
 
     <script>
+      // =====================================
+      // VIDEO PROJECTS
+      // =====================================
 
-        // =====================================
-        // VIDEO PROJECTS
-        // =====================================
+      const projects = [
+        {
+          file: "បង់ប្រាក់ផ្លូវល្បឿនលឿន.mp4",
 
-        const projects = [
+          poster: "thumbnails/expressway.png",
 
-            {
-                file: "បង់ប្រាក់ផ្លូវល្បឿនលឿន.mp4",
+          category: "Video Editing",
 
-                poster: "thumbnails/expressway.png",
+          title: "Expressway Toll Payment",
 
-                category: "Video Editing",
+          description: "A short video about paying the expressway toll.",
+        },
 
-                title: "Expressway Toll Payment",
+        {
+          file: "Drink_animition.mp4",
 
-                description:
-                    "A short video about paying the expressway toll."
-            },
+          poster: "thumbnails/Tube_cafe.png",
 
-            {
-                file: "Drink_animition.mp4",
+          category: "Motion Graphics",
 
-                poster: "thumbnails/tube_cafe.png",
+          title: "Creative Animation",
 
-                category: "Motion Graphics",
+          description: "A creative motion graphics and animation project.",
+        },
 
-                title: "Creative Animation",
+        {
+          file: "Project_Final_Sp.mp4",
 
-                description:
-                    "A creative motion graphics and animation project."
-            },
+          poster: "thumbnails/discesed.png",
 
-            {
-                file: "Project_Final_Sp.mp4",
+          category: "Social Media Video",
 
-                poster: "thumbnails/discesed.png",
+          title: "Promotional Video",
 
-                category: "Social Media Video",
+          description: "A promotional video created for social media.",
+        },
 
-                title: "Promotional Video",
+        {
+          file: "Final_Mv1.mp4",
 
-                description:
-                    "A promotional video created for social media."
-            },
+          poster: "thumbnails/MV.png",
 
-            {
-                file: "Final_Mv1.mp4",
+          category: "Social Media Video",
 
-                poster: "thumbnails/MV.png",
+          title: "MV (១អាទិត្យធ្វើឲ្យអូនយំ៧ថ្ងៃ)",
 
-                category: "Social Media Video",
+          description: "A music video editing project.",
+        },
+      ];
 
-                title: "MV (១អាទិត្យធ្វើឲ្យអូនយំ៧ថ្ងៃ)",
+      // =====================================
+      // ELEMENTS
+      // =====================================
 
-                description:
-                    "A music video editing project."
-            }
+      const gallery = document.getElementById("gallery");
 
-        ];
+      const player = document.getElementById("player");
 
+      const big = document.getElementById("playerVideo");
 
-        // =====================================
-        // ELEMENTS
-        // =====================================
+      const playerTitle = document.getElementById("playerTitle");
 
-        const gallery =
-            document.getElementById("gallery");
+      const playerText = document.getElementById("playerText");
 
-        const player =
-            document.getElementById("player");
+      const videoError = document.getElementById("videoError");
 
-        const big =
-            document.getElementById("playerVideo");
+      // =====================================
+      // IMAGE PATH
+      // =====================================
 
-        const playerTitle =
-            document.getElementById("playerTitle");
+      function getImagePath(file) {
+        if (!file) return "";
 
-        const playerText =
-            document.getElementById("playerText");
+        return "../images/" + file.split("/").map(encodeURIComponent).join("/");
+      }
 
-        const videoError =
-            document.getElementById("videoError");
+      // =====================================
+      // VIDEO PATH
+      // =====================================
 
+      function getVideoPath(file) {
+        return "../images/" + encodeURIComponent(file);
+      }
 
-        // =====================================
-        // IMAGE PATH
-        // =====================================
+      // =====================================
+      // DISPLAY VIDEO PROJECTS
+      // =====================================
 
-        function getImagePath(file) {
+      projects.forEach((project) => {
+        const card = document.createElement("article");
 
-            if (!file) return "";
+        card.className = "design-card";
 
-            return "../images/" +
-                file.split("/").map(encodeURIComponent).join("/");
+        card.tabIndex = 0;
 
-        }
+        card.setAttribute("role", "button");
 
+        card.setAttribute("aria-label", `Play ${project.title}`);
 
-        // =====================================
-        // VIDEO PATH
-        // =====================================
+        const videoSrc = getVideoPath(project.file);
 
-        function getVideoPath(file) {
+        const posterSrc = getImagePath(project.poster);
 
-            return "../images/" + encodeURIComponent(file);
+        // CARD HTML
 
-        }
-
-
-        // =====================================
-        // DISPLAY VIDEO PROJECTS
-        // =====================================
-
-        projects.forEach(project => {
-
-            const card = document.createElement("article");
-
-            card.className = "design-card";
-
-            card.tabIndex = 0;
-
-            card.setAttribute("role", "button");
-
-            card.setAttribute(
-                "aria-label",
-                `Play ${project.title}`
-            );
-
-
-            const videoSrc = getVideoPath(project.file);
-
-            const posterSrc = getImagePath(project.poster);
-
-
-            // CARD HTML
-
-            card.innerHTML = `
+        card.innerHTML = `
 
                 <div class="design-card-preview">
 
                     ${
-                        posterSrc
+                      posterSrc
                         ? `
                             <img
                                 src="${posterSrc}"
@@ -378,213 +303,147 @@
 
             `;
 
-
-            // =====================================
-            // THUMBNAIL ERROR
-            // =====================================
-
-            const thumbnail = card.querySelector("img");
-
-            if (thumbnail) {
-
-                thumbnail.addEventListener("error", () => {
-
-                    const placeholder =
-                        document.createElement("div");
-
-                    placeholder.className =
-                        "thumbnail-placeholder";
-
-                    placeholder.innerHTML =
-                        "<span>VIDEO PROJECT</span>";
-
-                    thumbnail.replaceWith(placeholder);
-
-                });
-
-            }
-
-
-            // =====================================
-            // OPEN VIDEO
-            // =====================================
-
-            const openVideo = () => {
-
-                big.pause();
-
-                big.removeAttribute("src");
-
-                big.load();
-
-                videoError.style.display = "none";
-
-                playerTitle.textContent = project.title;
-
-                playerText.textContent = project.description;
-
-                player.showModal();
-
-                big.src = videoSrc;
-
-                big.load();
-
-                big.play().catch(() => {
-                    // User can press the play button manually.
-                });
-
-            };
-
-
-            card.addEventListener("click", openVideo);
-
-
-            // KEYBOARD SUPPORT
-
-            card.addEventListener("keydown", event => {
-
-                if (
-                    event.key === "Enter" ||
-                    event.key === " "
-                ) {
-
-                    event.preventDefault();
-
-                    openVideo();
-
-                }
-
-            });
-
-
-            gallery.appendChild(card);
-
-        });
-
-
         // =====================================
-        // VIDEO ERROR
+        // THUMBNAIL ERROR
         // =====================================
 
-        big.addEventListener("error", () => {
+        const thumbnail = card.querySelector("img");
 
-            if (big.getAttribute("src")) {
+        if (thumbnail) {
+          thumbnail.addEventListener("error", () => {
+            const placeholder = document.createElement("div");
 
-                videoError.style.display = "block";
+            placeholder.className = "thumbnail-placeholder";
 
-            }
+            placeholder.innerHTML = "<span>VIDEO PROJECT</span>";
 
-        });
-
-
-        // =====================================
-        // CLOSE VIDEO
-        // =====================================
-
-        function closeVideo() {
-
-            if (player.open) {
-
-                player.close();
-
-            }
-
+            thumbnail.replaceWith(placeholder);
+          });
         }
 
-
-        document.getElementById("playerClose")
-            .addEventListener("click", closeVideo);
-
-
-        player.addEventListener("close", () => {
-
-            big.pause();
-
-            big.removeAttribute("src");
-
-            big.load();
-
-            videoError.style.display = "none";
-
-        });
-
-
-        // CLICK OUTSIDE TO CLOSE
-
-        player.addEventListener("click", event => {
-
-            if (event.target === player) {
-
-                closeVideo();
-
-            }
-
-        });
-
-
         // =====================================
-        // MOBILE MENU
+        // OPEN VIDEO
         // =====================================
 
-        const menuBtn =
-            document.getElementById("menuBtn");
+        const openVideo = () => {
+          big.pause();
 
-        const navLinks =
-            document.getElementById("navLinks");
+          big.removeAttribute("src");
 
+          big.load();
 
-        menuBtn.addEventListener("click", () => {
+          videoError.style.display = "none";
 
-            const active =
-                navLinks.classList.toggle("active");
+          playerTitle.textContent = project.title;
 
-            menuBtn.setAttribute(
-                "aria-expanded",
-                active
-            );
+          playerText.textContent = project.description;
 
+          player.showModal();
+
+          big.src = videoSrc;
+
+          big.load();
+
+          big.play().catch(() => {
+            // User can press the play button manually.
+          });
+        };
+
+        card.addEventListener("click", openVideo);
+
+        // KEYBOARD SUPPORT
+
+        card.addEventListener("keydown", (event) => {
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+
+            openVideo();
+          }
         });
 
+        gallery.appendChild(card);
+      });
 
-        // CLOSE MENU AFTER CLICK
+      // =====================================
+      // VIDEO ERROR
+      // =====================================
 
-        document.querySelectorAll(".nav-links a")
-            .forEach(link => {
+      big.addEventListener("error", () => {
+        if (big.getAttribute("src")) {
+          videoError.style.display = "block";
+        }
+      });
 
-                link.addEventListener("click", () => {
+      // =====================================
+      // CLOSE VIDEO
+      // =====================================
 
-                    navLinks.classList.remove("active");
+      function closeVideo() {
+        if (player.open) {
+          player.close();
+        }
+      }
 
-                    menuBtn.setAttribute(
-                        "aria-expanded",
-                        "false"
-                    );
+      document
+        .getElementById("playerClose")
+        .addEventListener("click", closeVideo);
 
-                });
+      player.addEventListener("close", () => {
+        big.pause();
 
-            });
+        big.removeAttribute("src");
 
+        big.load();
 
-        // ESCAPE KEY CLOSES VIDEO
+        videoError.style.display = "none";
+      });
 
-        player.addEventListener("cancel", () => {
+      // CLICK OUTSIDE TO CLOSE
 
-            big.pause();
+      player.addEventListener("click", (event) => {
+        if (event.target === player) {
+          closeVideo();
+        }
+      });
 
+      // =====================================
+      // MOBILE MENU
+      // =====================================
+
+      const menuBtn = document.getElementById("menuBtn");
+
+      const navLinks = document.getElementById("navLinks");
+
+      menuBtn.addEventListener("click", () => {
+        const active = navLinks.classList.toggle("active");
+
+        menuBtn.textContent = active ? "✕" : "☰";
+
+        menuBtn.setAttribute("aria-expanded", active);
+      });
+
+      // CLOSE MENU AFTER CLICK
+
+      document.querySelectorAll(".nav-links a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navLinks.classList.remove("active");
+
+          menuBtn.setAttribute("aria-expanded", "false");
         });
+      });
 
+      // ESCAPE KEY CLOSES VIDEO
+
+      player.addEventListener("cancel", () => {
+        big.pause();
+      });
     </script>
-
+    <script src="../js/nav.js" defer></script>
 
     <!-- FOOTER -->
 
     <footer>
-
-        <p>
-            © 2026 Sout Taikry. All Rights Reserved.
-        </p>
-
+      <p>© 2026 Sout Taikry. All Rights Reserved.</p>
     </footer>
-
-</body>
+  </body>
 </html>

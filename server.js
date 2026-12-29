@@ -10,16 +10,18 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 // Static files
-app.use(express.static(__dirname));
+['css', 'js', 'images', 'views'].forEach(dir =>
+    app.use(`/${dir}`, express.static(path.join(__dirname, dir)))
+);
 
 // Home page
-app.get('/', (req, res) => {
+app.get(['/', '/index.html'], (req, res) => {
     res.sendFile(path.join(__dirname, 'index.html'));
 });
 
 // Design page
 app.get('/design', (req, res) => {
-    res.sendFile(path.join(__dirname, 'views', 'design.html'));
+    res.redirect('/views/design.html');
 });
 
 // Start server

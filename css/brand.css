@@ -1,0 +1,18 @@
+:root{--rust:#962E02;--orange:#CC6F08;--gold:#ED980F;--yellow:#F09E04;--cream:#F5EFE6;--burgundy:#27090E;--wine:#411016;--orange-dark:#962E02;--muted:#78666A;--border:#E8D9CA}
+html{background:var(--cream)}
+html body{color:var(--burgundy);background:radial-gradient(circle at 70% 30%,var(--yellow),var(--orange) 45%,var(--rust)) top/100% 430px no-repeat,var(--cream)}
+html body .intro :is(h1,h1 span,p),html body main>section:first-child .section-heading :is(p,h2,span),html body main>section:first-child .design-intro,html body .hero :is(h1,h1 span,p){color:#fff}
+html body main>section:not(:first-child) .section-heading span{color:var(--orange)}
+html body :is(.card-info,.design-card-info) p{color:var(--rust)}
+html body .hero-btn,html body .visit,html body .btn{background:var(--wine);color:#fff}
+html body :is(.tours,.about){background:var(--cream)}
+html body .contact-box{background:var(--wine);color:#fff}
+html body .contact-box :is(h3,p){color:#fff}
+html body .contact-box .btn{background:var(--gold);color:var(--burgundy)}
+html body footer{background:var(--burgundy);color:#D8C2B5}
+html body:has(.website){background:var(--cream)}
+html body .website header.site-header{
+    background:radial-gradient(circle at 70% 30%,var(--yellow),var(--orange) 45%,var(--rust))
+}
+html body .website .hero{background:radial-gradient(circle at 70% 30%,var(--yellow),var(--orange) 45%,var(--rust))}
+html body .hero h1 span{font-family:Poppins,sans-serif}
