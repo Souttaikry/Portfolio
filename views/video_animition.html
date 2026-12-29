@@ -4,19 +4,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Video &amp; Animation | Sout Taikry</title>
 
+    <title>Video & Animation | Sout Taikry</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="../css/video_animition.css">
 
+    <!-- GOOGLE FONT -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <!-- HEADER -->
+    <!-- ================= HEADER ================= -->
+
     <header>
         <nav class="navbar">
-            <a href="/" class="logo">Sout <span>Taikry</span></a>
+
+            <a href="/" class="logo">
+                Sout <span>Taikry</span>
+            </a>
 
             <ul class="nav-links" id="navLinks">
                 <li><a href="/">Home</a></li>
@@ -24,23 +31,32 @@
                 <li><a href="#approach">Projects</a></li>
             </ul>
 
-            <div class="nav-actions">
-                <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
-                    ☰
-                </button>
-            </div>
+            <button class="menu-btn" id="menuBtn"
+                    aria-label="Toggle menu"
+                    aria-expanded="false">
+                ☰
+            </button>
+
         </nav>
     </header>
 
-    <!-- MAIN -->
+
+    <!-- ================= MAIN ================= -->
+
     <main>
 
-        <!-- PROJECT SECTION -->
+        <!-- VIDEO PROJECTS -->
+
         <section class="section" id="approach">
 
             <div class="section-heading">
+
                 <p>MY WORK</p>
-                <h2>Video &amp; <span>Animation</span></h2>
+
+                <h2>
+                    Video &amp; <span>Animation</span>
+                </h2>
+
             </div>
 
             <p class="design-intro">
@@ -53,45 +69,91 @@
         </section>
 
 
-        <!-- SERVICES SECTION -->
+        <!-- ================= SERVICES ================= -->
+
         <section class="section" id="services">
 
             <div class="section-heading">
+
                 <p>WHAT I DO</p>
-                <h2>Video <span>Services</span></h2>
+
+                <h2>
+                    Video <span>Services</span>
+                </h2>
+
             </div>
 
             <div class="skills-container">
 
                 <article class="skill-card">
+
+                    <div class="skill-icon">✂</div>
+
                     <h3>Video Editing</h3>
-                    <p>Cutting, color and sound for short videos.</p>
+
+                    <p>
+                        Cutting, color grading and sound editing
+                        for engaging videos.
+                    </p>
+
                 </article>
 
+
                 <article class="skill-card">
+
+                    <div class="skill-icon">✦</div>
+
                     <h3>Motion Graphics</h3>
-                    <p>Animated text, shapes and logos.</p>
+
+                    <p>
+                        Animated text, shapes, transitions
+                        and creative logo animations.
+                    </p>
+
                 </article>
 
+
                 <article class="skill-card">
+
+                    <div class="skill-icon">▶</div>
+
                     <h3>Social Media Videos</h3>
-                    <p>Short promotions for products and events.</p>
+
+                    <p>
+                        Short promotional videos for products,
+                        brands and events.
+                    </p>
+
                 </article>
 
             </div>
+
         </section>
 
 
-        <!-- CONTACT SECTION -->
+        <!-- ================= CONTACT ================= -->
+
         <section class="section">
 
             <div class="contact-box">
-                <h3>Have a video project in mind?</h3>
-                <p>Let's bring your idea to life.</p>
 
-                <a class="btn primary" href="mailto:your-email@example.com">
-                    Get in touch
+                <p class="contact-label">LET'S WORK TOGETHER</p>
+
+                <h3>
+                    Have a video project in mind?
+                </h3>
+
+                <p>
+                    Let's bring your idea to life.
+                </p>
+
+                <a class="btn primary"
+                   href="mailto:your-email@example.com">
+
+                    Get in touch →
+
                 </a>
+
             </div>
 
         </section>
@@ -99,23 +161,36 @@
     </main>
 
 
-    <!-- VIDEO POPUP -->
+    <!-- ================= VIDEO POPUP ================= -->
+
     <dialog class="player" id="player">
 
-        <video id="playerVideo" controls playsinline></video>
+        <button class="popup-close" id="playerClose"
+                type="button" aria-label="Close video">
+            ✕
+        </button>
+
+        <video
+            id="playerVideo"
+            controls
+            playsinline
+            preload="none">
+        </video>
 
         <h2 id="playerTitle"></h2>
 
         <p id="playerText"></p>
 
-        <button class="btn primary" id="playerClose" type="button">
-            Close video
-        </button>
+        <div class="video-error" id="videoError">
+            Unable to load this video.
+            Please check the video file or hosting URL.
+        </div>
 
     </dialog>
 
 
-    <!-- JAVASCRIPT -->
+    <!-- ================= JAVASCRIPT ================= -->
+
     <script>
 
         // =====================================
@@ -126,37 +201,55 @@
 
             {
                 file: "បង់ប្រាក់ផ្លូវល្បឿនលឿន.mp4",
-                category: "Video Editing",
-                title: "Expressway Toll Payment",
-                description: "A short video about paying the expressway toll."
-            },
 
-            {
-                file: "បង់ប្រាក់ផ្លូវល្បឿនលឿន.mp4",
-                category: "Motion Graphics",
-                title: "Creative Animation",
-                description: "A creative motion graphics and animation project."
+                poster: "thumbnails/expressway.png",
+
+                category: "Video Editing",
+
+                title: "Expressway Toll Payment",
+
+                description:
+                    "A short video about paying the expressway toll."
             },
 
             {
                 file: "Drink_animition.mp4",
+
+                poster: "thumbnails/tube_cafe.png",
+
+                category: "Motion Graphics",
+
+                title: "Creative Animation",
+
+                description:
+                    "A creative motion graphics and animation project."
+            },
+
+            {
+                file: "Project_Final_Sp.mp4",
+
+                poster: "thumbnails/discesed.png",
+
                 category: "Social Media Video",
+
                 title: "Promotional Video",
-                description: "A promotional video created for social media."
+
+                description:
+                    "A promotional video created for social media."
             },
 
             {
                 file: "Final_Mv1.mp4",
+
+                poster: "thumbnails/MV.png",
+
                 category: "Social Media Video",
-                title: "MV(១អាទិត្យធ្វើឲ្យអូនយំ៧ថ្ងៃ)",
-                description: "A promotional video created for social media."
-            }// },
-            // {
-            //     file: "Project_Final_Sp.mp4",
-            //     category: "Social Media Video",
-            //     title: "Sort_film(ការសម្រេចចិត្ត)",
-            //     description: "A promotional video created for social media."
-            // }
+
+                title: "MV (១អាទិត្យធ្វើឲ្យអូនយំ៧ថ្ងៃ)",
+
+                description:
+                    "A music video editing project."
+            }
 
         ];
 
@@ -165,22 +258,55 @@
         // ELEMENTS
         // =====================================
 
-        const gallery = document.getElementById("gallery");
+        const gallery =
+            document.getElementById("gallery");
 
-        const player = document.getElementById("player");
+        const player =
+            document.getElementById("player");
 
-        const big = document.getElementById("playerVideo");
+        const big =
+            document.getElementById("playerVideo");
 
-        const playerTitle = document.getElementById("playerTitle");
+        const playerTitle =
+            document.getElementById("playerTitle");
 
-        const playerText = document.getElementById("playerText");
+        const playerText =
+            document.getElementById("playerText");
+
+        const videoError =
+            document.getElementById("videoError");
+
+
+        // =====================================
+        // IMAGE PATH
+        // =====================================
+
+        function getImagePath(file) {
+
+            if (!file) return "";
+
+            return "../images/" +
+                file.split("/").map(encodeURIComponent).join("/");
+
+        }
+
+
+        // =====================================
+        // VIDEO PATH
+        // =====================================
+
+        function getVideoPath(file) {
+
+            return "../images/" + encodeURIComponent(file);
+
+        }
 
 
         // =====================================
         // DISPLAY VIDEO PROJECTS
         // =====================================
 
-        projects.forEach((project, index) => {
+        projects.forEach(project => {
 
             const card = document.createElement("article");
 
@@ -195,25 +321,48 @@
                 `Play ${project.title}`
             );
 
-            const videoSrc = "../images/" + project.file;
+
+            const videoSrc = getVideoPath(project.file);
+
+            const posterSrc = getImagePath(project.poster);
+
+
+            // CARD HTML
 
             card.innerHTML = `
 
                 <div class="design-card-preview">
 
-                    <video
-                        src="${videoSrc}#t=0.1"
-                        muted
-                        loop
-                        playsinline
-                        preload="metadata">
-                    </video>
+                    ${
+                        posterSrc
+                        ? `
+                            <img
+                                src="${posterSrc}"
+                                alt="${project.title}"
+                                loading="lazy"
+                            >
+                        `
+                        : `
+                            <div class="thumbnail-placeholder">
+                                <span>VIDEO PROJECT</span>
+                            </div>
+                        `
+                    }
+
+                    <div class="preview-overlay">
+
+                        <span class="preview-play">
+                            ▶
+                        </span>
+
+                    </div>
 
                 </div>
 
+
                 <div class="design-card-info">
 
-                    <div>
+                    <div class="card-text">
 
                         <p>${project.category}</p>
 
@@ -221,47 +370,54 @@
 
                     </div>
 
-                    <span>▶</span>
+                    <span class="play-icon">
+                        ▶
+                    </span>
 
                 </div>
 
             `;
 
 
-            // VIDEO PREVIEW
+            // =====================================
+            // THUMBNAIL ERROR
+            // =====================================
 
-            const preview = card.querySelector("video");
+            const thumbnail = card.querySelector("img");
 
+            if (thumbnail) {
 
-            card.addEventListener("mouseenter", () => {
+                thumbnail.addEventListener("error", () => {
 
-                preview.play().catch(() => {});
+                    const placeholder =
+                        document.createElement("div");
 
-            });
+                    placeholder.className =
+                        "thumbnail-placeholder";
 
+                    placeholder.innerHTML =
+                        "<span>VIDEO PROJECT</span>";
 
-            card.addEventListener("mouseleave", () => {
+                    thumbnail.replaceWith(placeholder);
 
-                preview.pause();
+                });
 
-                preview.currentTime = 0;
-
-            });
+            }
 
 
             // =====================================
-            // OPEN VIDEO PLAYER
+            // OPEN VIDEO
             // =====================================
 
             const openVideo = () => {
 
-                preview.pause();
-
                 big.pause();
 
-                big.src = videoSrc;
+                big.removeAttribute("src");
 
                 big.load();
+
+                videoError.style.display = "none";
 
                 playerTitle.textContent = project.title;
 
@@ -269,7 +425,13 @@
 
                 player.showModal();
 
-                big.play().catch(() => {});
+                big.src = videoSrc;
+
+                big.load();
+
+                big.play().catch(() => {
+                    // User can press the play button manually.
+                });
 
             };
 
@@ -279,11 +441,14 @@
 
             // KEYBOARD SUPPORT
 
-            card.addEventListener("keydown", (e) => {
+            card.addEventListener("keydown", event => {
 
-                if (e.key === "Enter" || e.key === " ") {
+                if (
+                    event.key === "Enter" ||
+                    event.key === " "
+                ) {
 
-                    e.preventDefault();
+                    event.preventDefault();
 
                     openVideo();
 
@@ -292,25 +457,43 @@
             });
 
 
-            // ADD CARD
-
             gallery.appendChild(card);
 
         });
 
 
         // =====================================
-        // CLOSE VIDEO PLAYER
+        // VIDEO ERROR
         // =====================================
 
-        document.getElementById("playerClose").addEventListener(
-            "click",
-            () => {
+        big.addEventListener("error", () => {
+
+            if (big.getAttribute("src")) {
+
+                videoError.style.display = "block";
+
+            }
+
+        });
+
+
+        // =====================================
+        // CLOSE VIDEO
+        // =====================================
+
+        function closeVideo() {
+
+            if (player.open) {
 
                 player.close();
 
             }
-        );
+
+        }
+
+
+        document.getElementById("playerClose")
+            .addEventListener("click", closeVideo);
 
 
         player.addEventListener("close", () => {
@@ -321,6 +504,21 @@
 
             big.load();
 
+            videoError.style.display = "none";
+
+        });
+
+
+        // CLICK OUTSIDE TO CLOSE
+
+        player.addEventListener("click", event => {
+
+            if (event.target === player) {
+
+                closeVideo();
+
+            }
+
         });
 
 
@@ -328,31 +526,65 @@
         // MOBILE MENU
         // =====================================
 
-        document.getElementById("menuBtn").addEventListener(
-            "click",
-            () => {
+        const menuBtn =
+            document.getElementById("menuBtn");
 
-                document.getElementById("navLinks")
-                    .classList.toggle("active");
-
-            }
-        );
+        const navLinks =
+            document.getElementById("navLinks");
 
 
-        // CLOSE MENU AFTER CLICKING LINK
+        menuBtn.addEventListener("click", () => {
 
-        document.querySelectorAll(".nav-links a").forEach(link => {
+            const active =
+                navLinks.classList.toggle("active");
 
-            link.addEventListener("click", () => {
+            menuBtn.setAttribute(
+                "aria-expanded",
+                active
+            );
 
-                document.getElementById("navLinks")
-                    .classList.remove("active");
+        });
+
+
+        // CLOSE MENU AFTER CLICK
+
+        document.querySelectorAll(".nav-links a")
+            .forEach(link => {
+
+                link.addEventListener("click", () => {
+
+                    navLinks.classList.remove("active");
+
+                    menuBtn.setAttribute(
+                        "aria-expanded",
+                        "false"
+                    );
+
+                });
 
             });
+
+
+        // ESCAPE KEY CLOSES VIDEO
+
+        player.addEventListener("cancel", () => {
+
+            big.pause();
 
         });
 
     </script>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Sout Taikry. All Rights Reserved.
+        </p>
+
+    </footer>
 
 </body>
 </html>
