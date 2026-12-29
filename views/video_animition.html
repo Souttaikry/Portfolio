@@ -406,32 +406,6 @@
         }
       });
 
-      // =====================================
-      // MOBILE MENU
-      // =====================================
-
-      const menuBtn = document.getElementById("menuBtn");
-
-      const navLinks = document.getElementById("navLinks");
-
-      menuBtn.addEventListener("click", () => {
-        const active = navLinks.classList.toggle("active");
-
-        menuBtn.textContent = active ? "✕" : "☰";
-
-        menuBtn.setAttribute("aria-expanded", active);
-      });
-
-      // CLOSE MENU AFTER CLICK
-
-      document.querySelectorAll(".nav-links a").forEach((link) => {
-        link.addEventListener("click", () => {
-          navLinks.classList.remove("active");
-
-          menuBtn.setAttribute("aria-expanded", "false");
-        });
-      });
-
       // ESCAPE KEY CLOSES VIDEO
 
       player.addEventListener("cancel", () => {
